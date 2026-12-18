@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance & Budget Management | Aminur Rahman</title>
+<meta name="description" content="Aminur Rahman — Accounts &amp; Finance Professional (CA-CC, MBA). Budget management, donor compliance and project finance for international NGOs and humanitarian organisations.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Aminur Rahman <span>| Finance Professional</span></a>
+    <nav>
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="finance.html" class="active">Finance</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding:72px 0 56px">
+    <div class="wrap">
+      <span class="eyebrow">Finance</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.4rem)">Finance &amp; budget management</h1>
+      <p class="lead">
+        The financial disciplines I apply to donor-funded projects — from the first
+        budget draft through to reconciliation and audit readiness.
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Areas of practice</h2>
+      <div class="grid grid-2" style="margin-top:36px">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Budget preparation and monitoring</h3>
+          <p>Building project budgets and tracking performance against them throughout the project cycle.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Budget vs Actual analysis</h3>
+          <p>Regular BVA review to identify variances early and support informed management decisions.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Expenditure tracking</h3>
+          <p>Monitoring commitments and spend against approved lines, with clear documentation at every stage.</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>Financial reporting and reconciliation</h3>
+          <p>Periodic donor and management reporting, bank reconciliation and ledger control.</p>
+        </div>
+        <div class="card">
+          <span class="num">05</span>
+          <h3>Donor compliance</h3>
+          <p>Aligning financial practice with donor regulations and reporting formats across multiple funding streams.</p>
+        </div>
+        <div class="card">
+          <span class="num">06</span>
+          <h3>Internal controls</h3>
+          <p>Supporting control environments that protect funds and stand up to internal and external audit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How I work</h2>
+      <p class="section-intro">
+        A consistent approach to financial management in a project environment.
+      </p>
+      <ul class="ticks">
+        <li>Establish the budget structure early, aligned to donor budget lines and reporting requirements.</li>
+        <li>Review actuals against budget on a regular cycle rather than at reporting deadlines.</li>
+        <li>Keep documentation complete and traceable, so any transaction can be evidenced on request.</li>
+        <li>Flag variances and compliance risks to management as they emerge, not after the fact.</li>
+        <li>Coordinate closely with programme and logistics colleagues so that finance reflects operational reality.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Aminur Rahman &middot; Chattogram, Bangladesh</span>
+    <span>Accounts &amp; Finance Professional &middot; CA-CC, MBA</span>
+  </div>
+</footer>
+</body>
+</html>

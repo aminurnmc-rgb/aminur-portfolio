@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Experience | Aminur Rahman</title>
+<meta name="description" content="Aminur Rahman — Accounts &amp; Finance Professional (CA-CC, MBA). Budget management, donor compliance and project finance for international NGOs and humanitarian organisations.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Aminur Rahman <span>| Finance Professional</span></a>
+    <nav>
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="finance.html">Finance</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding:72px 0 56px">
+    <div class="wrap">
+      <span class="eyebrow">Projects</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.4rem)">Project experience</h1>
+      <p class="lead">
+        Experience across humanitarian response and development programming, working
+        with international donors, partners and field teams.
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Where I have worked</h2>
+      <div class="grid grid-2" style="margin-top:36px">
+        <div class="card">
+          <h3>Humanitarian programme finance</h3>
+          <p>Financial administration within humanitarian response settings, including cash-based programming and field-level payment processes.</p>
+        </div>
+        <div class="card">
+          <h3>Donor-funded project accounting</h3>
+          <p>Accounting and reporting for projects funded by institutional donors and international partners, each with their own compliance requirements.</p>
+        </div>
+        <div class="card">
+          <h3>Field finance and operational coordination</h3>
+          <p>Working at field level to keep finance, logistics and programme delivery aligned in fast-moving operational environments.</p>
+        </div>
+        <div class="card">
+          <h3>Logistics and inventory management</h3>
+          <p>Warehouse management, stock records and procurement documentation integrated with project accounting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Donors and partners</h2>
+      <p class="section-intro">
+        Projects I have supported have been funded or delivered in partnership with:
+      </p>
+      <div class="grid grid-3">
+        <div class="card"><h3>LEGO Foundation</h3><p>ECD / SPLASH project, BRAC HCMP.</p></div>
+        <div class="card"><h3>IRC</h3><p>Partnership delivery, BNWLA.</p></div>
+        <div class="card"><h3>ECHO</h3><p>Humanitarian funding, BNWLA.</p></div>
+        <div class="card"><h3>FCDO</h3><p>Development funding, BNWLA.</p></div>
+        <div class="card"><h3>IOM</h3><p>Cash for Work programme, Prottyashi.</p></div>
+        <div class="card"><h3>PKSF / World Bank</h3><p>RAISE project, CODEC.</p></div>
+        <div class="card"><h3>UNHCR</h3><p>Education project, CODEC.</p></div>
+        <div class="card"><h3>Helvetas / SDC</h3><p>Programme funding, Khan Foundation.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Aminur Rahman &middot; Chattogram, Bangladesh</span>
+    <span>Accounts &amp; Finance Professional &middot; CA-CC, MBA</span>
+  </div>
+</footer>
+</body>
+</html>

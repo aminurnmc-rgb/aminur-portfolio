@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Skills | Aminur Rahman</title>
+<meta name="description" content="Aminur Rahman — Accounts &amp; Finance Professional (CA-CC, MBA). Budget management, donor compliance and project finance for international NGOs and humanitarian organisations.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Aminur Rahman <span>| Finance Professional</span></a>
+    <nav>
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="finance.html">Finance</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html" class="active">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding:72px 0 56px">
+    <div class="wrap">
+      <span class="eyebrow">Skills</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.4rem)">Digital skills</h1>
+      <p class="lead">
+        The accounting platforms, productivity tools and emerging technologies I use
+        to run finance processes efficiently.
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Accounting &amp; productivity</h2>
+      <div class="grid grid-2" style="margin-top:36px">
+        <div class="card">
+          <h3>Tally Prime</h3>
+          <p>Day-to-day accounting entries, ledgers and financial statements.</p>
+        </div>
+        <div class="card">
+          <h3>Microsoft Excel</h3>
+          <p>Budget models, BVA analysis, expenditure tracking and reporting schedules.</p>
+        </div>
+        <div class="card">
+          <h3>Google Sheets &amp; Forms</h3>
+          <p>Collaborative tracking sheets, data collection forms and shared reporting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Platform familiarity</h2>
+      <p class="section-intro">
+        Working familiarity with the following accounting and ERP platforms.
+      </p>
+      <div class="grid grid-3">
+        <div class="card"><h3>QuickBooks</h3></div>
+        <div class="card"><h3>Xero</h3></div>
+        <div class="card"><h3>Zoho Books</h3></div>
+        <div class="card"><h3>Odoo</h3></div>
+        <div class="card"><h3>SAP</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>AI &amp; automation</h2>
+      <div class="grid grid-2" style="margin-top:36px">
+        <div class="card">
+          <h3>ChatGPT</h3>
+          <p>Drafting, summarising and working through finance and reporting tasks.</p>
+        </div>
+        <div class="card">
+          <h3>Gemini</h3>
+          <p>Research, document review and productivity support.</p>
+        </div>
+        <div class="card">
+          <h3>Google AI Studio</h3>
+          <p>Exploring AI-assisted workflows for reporting and data handling.</p>
+        </div>
+        <div class="card">
+          <h3>Google Apps Script &amp; Make.com</h3>
+          <p>Workflow automation concepts — connecting sheets, forms and reporting processes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Aminur Rahman &middot; Chattogram, Bangladesh</span>
+    <span>Accounts &amp; Finance Professional &middot; CA-CC, MBA</span>
+  </div>
+</footer>
+</body>
+</html>

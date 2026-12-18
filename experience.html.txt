@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professional Experience | Aminur Rahman</title>
+<meta name="description" content="Aminur Rahman — Accounts &amp; Finance Professional (CA-CC, MBA). Budget management, donor compliance and project finance for international NGOs and humanitarian organisations.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Aminur Rahman <span>| Finance Professional</span></a>
+    <nav>
+      <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experience.html" class="active">Experience</a></li>
+      <li><a href="finance.html">Finance</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding:72px 0 56px">
+    <div class="wrap">
+      <span class="eyebrow">Experience</span>
+      <h1 style="font-size:clamp(1.8rem,4vw,2.4rem)">Professional experience</h1>
+      <p class="lead">
+        Roles held across humanitarian response, development programmes and the
+        commercial sector, with a consistent focus on finance, administration and
+        operational coordination.
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Career history</h2>
+      <div style="margin-top:44px">
+
+        <div class="job">
+          <div class="meta">July 2026 &ndash; December 2026</div>
+          <h3>Deputy Project Manager &ndash; Admin &amp; Logistics</h3>
+          <div class="org">BRAC HCMP &middot; Ukhiya, Bangladesh</div>
+          <p style="color:var(--charcoal-soft);font-size:.95rem">
+            LEGO Foundation-funded ECD / SPLASH project.
+          </p>
+          <ul>
+            <li>Budget monitoring and financing oversight for the project</li>
+            <li>Budget vs Actual (BVA) analysis and expenditure tracking</li>
+            <li>Logistics and warehouse management</li>
+            <li>Field operational coordination</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="meta">January 2025 &ndash; May 2026</div>
+          <h3>Senior Admin &amp; Accounts Officer</h3>
+          <div class="org">BNWLA &middot; Bangladesh</div>
+          <p style="color:var(--charcoal-soft);font-size:.95rem">
+            IRC partnership; ECHO and FCDO-funded projects.
+          </p>
+          <ul>
+            <li>Administration and accounts management under an IRC partnership</li>
+            <li>Financial processes for ECHO and FCDO-funded project activities</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="meta">August 2023 &ndash; May 2024</div>
+          <h3>Finance &amp; Cash for Work Officer</h3>
+          <div class="org">Prottyashi &middot; Bangladesh</div>
+          <p style="color:var(--charcoal-soft);font-size:.95rem">
+            IOM-funded project.
+          </p>
+          <ul>
+            <li>Finance administration for a Cash for Work programme</li>
+            <li>Payment processing and financial record keeping</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="meta">January 2023 &ndash; July 2023</div>
+          <h3>Accounts Officer</h3>
+          <div class="org">CODEC &middot; Bangladesh</div>
+          <p style="color:var(--charcoal-soft);font-size:.95rem">
+            PKSF / World Bank RAISE project.
+          </p>
+          <ul>
+            <li>Accounts management for a PKSF / World Bank-funded project</li>
+            <li>Ledger maintenance and financial record keeping</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="meta">March 2022 &ndash; December 2022</div>
+          <h3>Assistant Finance &amp; Logistics Officer</h3>
+          <div class="org">CODEC &middot; Bangladesh</div>
+          <p style="color:var(--charcoal-soft);font-size:.95rem">
+            UNHCR Education Project.
+          </p>
+          <ul>
+            <li>Finance and logistics support for a UNHCR-funded education project</li>
+            <li>Procurement documentation and inventory records</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="meta">October 2019 &ndash; February 2022</div>
+          <h3>Cluster Finance &amp; Administration Coordinator</h3>
+          <div class="org">Khan Foundation &middot; Bangladesh</div>
+          <p style="color:var(--charcoal-soft);font-size:.95rem">
+            Helvetas / SDC-funded programme.
+          </p>
+          <ul>
+            <li>Cluster-level finance and administration coordination</li>
+            <li>Financial reporting for a Helvetas / SDC-funded programme</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="meta">January 2018 &ndash; April 2019</div>
+          <h3>Admin &amp; Accounts</h3>
+          <div class="org">Makkah Lighting Center &middot; Saudi Arabia</div>
+          <ul>
+            <li>Administration and accounts operations in a commercial setting</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="meta">Earlier experience</div>
+          <h3>Earlier roles</h3>
+          <div class="org">Shafiq Enterprise &middot; Bangladesh Cricket Board &middot; Alchemy Software</div>
+          <ul>
+            <li>Accounts and administrative responsibilities across commercial and sporting organisations</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Aminur Rahman &middot; Chattogram, Bangladesh</span>
+    <span>Accounts &amp; Finance Professional &middot; CA-CC, MBA</span>
+  </div>
+</footer>
+</body>
+</html>

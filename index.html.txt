@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Aminur Rahman</title>
+<meta name="description" content="Aminur Rahman — Accounts &amp; Finance Professional (CA-CC, MBA). Budget management, donor compliance and project finance for international NGOs and humanitarian organisations.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Aminur Rahman <span>| Finance Professional</span></a>
+    <nav>
+      <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="finance.html">Finance</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Accounts &amp; Finance Professional</span>
+      <h1>Aminur Rahman</h1>
+      <p class="role">Accounts &amp; Finance Professional | CA-CC, MBA</p>
+      <p class="loc">Chattogram, Bangladesh</p>
+      <p class="lead">
+        Finance and accounts professional with over a decade of experience across the
+        development and humanitarian sector. I specialise in donor-funded project
+        accounting, budget monitoring and expenditure control for organisations working
+        with international partners and multilateral donors.
+      </p>
+      <div class="btns">
+        <a class="btn btn-primary" href="contact.html">Get in touch</a>
+        <a class="btn btn-ghost" href="experience.html">View experience</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Core specialisations</h2>
+      <p class="section-intro">
+        The areas where I bring the most depth to finance and operations teams.
+      </p>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Budget Management</h3>
+          <p>Budget preparation, monitoring and Budget vs Actual analysis across multi-donor project portfolios.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Donor Compliance</h3>
+          <p>Financial reporting and reconciliation aligned to donor requirements, with strong internal controls.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Project Finance</h3>
+          <p>Expenditure tracking and field finance coordination for humanitarian and development programmes.</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>Logistics &amp; Inventory</h3>
+          <p>Warehouse management, procurement support and inventory control integrated with project accounting.</p>
+        </div>
+        <div class="card">
+          <span class="num">05</span>
+          <h3>Financial Reporting</h3>
+          <p>Periodic reporting, bank and ledger reconciliation, and preparation for internal and external audit.</p>
+        </div>
+        <div class="card">
+          <span class="num">06</span>
+          <h3>Systems &amp; Tools</h3>
+          <p>Tally Prime, advanced Excel and Google Workspace, with familiarity across major accounting platforms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Explore</h2>
+      <p class="section-intro">Navigate to the section that matters most to you.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3><a href="about.html" style="color:inherit;text-decoration:none">About me &rarr;</a></h3>
+          <p>Qualifications, professional background and the principles that guide my work.</p>
+        </div>
+        <div class="card">
+          <h3><a href="experience.html" style="color:inherit;text-decoration:none">Professional experience &rarr;</a></h3>
+          <p>Roles held across humanitarian and development organisations since 2014.</p>
+        </div>
+        <div class="card">
+          <h3><a href="finance.html" style="color:inherit;text-decoration:none">Finance &amp; budget management &rarr;</a></h3>
+          <p>How I approach budgeting, analysis, reporting and donor compliance.</p>
+        </div>
+        <div class="card">
+          <h3><a href="projects.html" style="color:inherit;text-decoration:none">Project experience &rarr;</a></h3>
+          <p>Humanitarian programme finance, donor-funded accounting and field coordination.</p>
+        </div>
+        <div class="card">
+          <h3><a href="skills.html" style="color:inherit;text-decoration:none">Digital skills &rarr;</a></h3>
+          <p>Accounting software, spreadsheet and reporting tools, and AI-assisted workflows.</p>
+        </div>
+        <div class="card">
+          <h3><a href="education.html" style="color:inherit;text-decoration:none">Education &amp; certifications &rarr;</a></h3>
+          <p>Professional qualifications, degrees and sector-specific training.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p class="section-intro">
+        Open to finance and accounts roles with international NGOs, humanitarian
+        organisations and finance teams across the Middle East.
+      </p>
+      <div class="btns" style="margin-top:0">
+        <a class="btn btn-primary" href="contact.html">Contact me</a>
+        <a class="btn btn-ghost" href="mailto:aminur.nmc@gmail.com">aminur.nmc@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Aminur Rahman &middot; Chattogram, Bangladesh</span>
+    <span>Accounts &amp; Finance Professional &middot; CA-CC, MBA</span>
+  </div>
+</footer>
+</body>
+</html>
